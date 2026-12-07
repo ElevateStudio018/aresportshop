@@ -7,9 +7,9 @@
 <meta name="description" content="Specialistbutik för skidåkning och fjällsport i Undersåker, Åredalen. Uthyrning, bootfitting och Åre Ski Academy. Öppet varje dag 10–16.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#1b2228;--mut:#55636d;--line:#dfe3e6;--g:max(4vw,16px)}
+:root{--ink:#1b2228;--mut:#55636d;--line:#dfe3e6;--fog:#eef1f2;--g:max(4vw,16px)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Raleway,system-ui,sans-serif;overflow-x:clip}
 img{display:block;max-width:100%}
@@ -23,242 +23,159 @@ p{margin:0}
 .nav .in{display:flex;align-items:center;gap:28px;height:72px}
 .nav img{height:34px;width:auto}
 .nav ul{display:flex;gap:26px;list-style:none;margin:0 auto 0 0;padding:0;font-weight:600}
-@media(max-width:820px){.nav ul{display:none}.nav .btn{margin-left:auto}}
-.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 30px;border-radius:5px;background:#fff;color:var(--ink);font:600 17px Raleway,sans-serif;white-space:nowrap;transition:background .2s}
+@media(max-width:860px){.nav ul{display:none}.nav .btn{margin-left:auto}}
+/* knappar */
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:999px;background:#fff;color:var(--ink);font:600 17px Raleway,sans-serif;white-space:nowrap;transition:background .2s}
 .btn:hover{background:#e9eef1}
-.btn.d{background:var(--ink);color:#fff;border-radius:999px;min-height:44px;padding:0 22px;font-size:15px}
-/* image base */
-.ph{position:relative;overflow:hidden;background:#3a4650}
-.ph>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
-.ph:hover>img{transform:scale(1.03)}
-.ph::after{content:"";position:absolute;inset:0;background:rgba(15,20,25,.22);pointer-events:none}
-.tx{position:absolute;z-index:1;color:#fff}
-.tx h3{text-shadow:0 1px 20px rgba(0,0,0,.18)}
-.tx p{font-size:clamp(16px,1.25vw,21px);line-height:1.45;font-weight:500;margin-top:clamp(14px,1.4vw,22px);max-width:32ch}
-/* hero */
-.hero{position:relative;height:min(92svh,920px);min-height:600px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;overflow:hidden;background:#2b3a44}
-.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:sl 24s infinite}
-.slides img:nth-child(1){animation-delay:0s;opacity:1}
-.slides img:nth-child(2){animation-delay:6s}
-.slides img:nth-child(3){animation-delay:12s}
-.slides img:nth-child(4){animation-delay:18s}
-@keyframes sl{0%{opacity:0;transform:scale(1.08)}5%{opacity:1}25%{opacity:1}30%{opacity:0}100%{opacity:0;transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(15,20,25,.72),rgba(15,20,25,.25) 55%,rgba(15,20,25,.15))}
-.hx{position:relative;z-index:1;width:100%;padding-bottom:clamp(36px,4.5vw,64px)}
-.open{display:inline-block;font-size:14px;font-weight:600;padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);margin-bottom:clamp(18px,2vw,28px)}
-.hero h1{font-size:clamp(48px,7.6vw,132px);line-height:.95;max-width:11ch;letter-spacing:-.03em}
-.hero h1 em{font-style:italic;font-weight:300;display:block}
-.hero p{font-size:clamp(17px,1.4vw,22px);font-weight:500;margin-top:clamp(18px,1.8vw,28px);max-width:40ch}
-.hb{display:flex;gap:14px;flex-wrap:wrap;margin-top:clamp(24px,2.6vw,36px)}
-.hero .btn{border-radius:999px}
+.btn.sq{border-radius:5px}
+.btn.d{background:var(--ink);color:#fff;min-height:44px;padding:0 22px;font-size:15px}
+.btn.k{background:var(--ink);color:#fff}
+.btn.k:hover{background:#2b3a44}
 .btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
 .btn.o:hover{background:rgba(255,255,255,.12)}
-.hl{position:relative;z-index:1;width:100%;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.35)}
-.hl a{display:flex;justify-content:space-between;align-items:center;padding:22px 24px 26px 0;font-weight:600;font-size:clamp(16px,1.3vw,20px)}
-.hl a+a{padding-left:24px;border-left:1px solid rgba(255,255,255,.35)}
-.hl i{font-style:normal;transition:transform .2s}
-.hl a:hover i{transform:translateX(6px)}
-@media(max-width:700px){.hl{grid-template-columns:1fr}.hl a,.hl a+a{padding:16px 0;border-left:0;border-bottom:1px solid rgba(255,255,255,.25)}.hl a:last-child{border-bottom:0}.hero{height:auto;min-height:100svh;padding-top:100px}}
-@media(prefers-reduced-motion:reduce){.slides img{animation:none}.slides img:not(:first-child){display:none}}
-/* intro */
-.intro{padding-block:clamp(64px,8vw,128px)}
-.stmt{font-size:clamp(28px,3.4vw,56px);line-height:1.15;font-weight:600;letter-spacing:-.02em;max-width:24ch}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,32px);margin-top:clamp(40px,5vw,80px);border-top:1.5px solid var(--ink)}
-.facts div{padding-top:22px;display:flex;flex-direction:column;gap:8px}
-.facts b{font-size:clamp(40px,4.4vw,76px);font-weight:800;line-height:1;letter-spacing:-.03em}
-.facts span{color:var(--mut)}
-@media(max-width:700px){.facts{grid-template-columns:1fr}.facts div{padding-bottom:6px}}
-/* bootfitting band */
-.band{background:#eef1f2;padding-block:clamp(64px,8vw,128px);margin-top:clamp(64px,8vw,128px)}
-.bt{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,96px);align-items:end}
-.bt h2{font-size:clamp(38px,4.6vw,80px);line-height:1;letter-spacing:-.03em}
-.bt p{font-size:clamp(17px,1.3vw,20px);color:var(--mut);max-width:40ch}
-.st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(20px,3vw,56px);margin-top:clamp(48px,6vw,96px)}
-.st div{border-top:1px solid #c3cfd6;padding:22px 0 36px}
-.st h3{font-size:clamp(19px,1.4vw,23px);font-weight:700;margin-bottom:8px}
-.st p{color:var(--mut)}
-@media(max-width:900px){.bt{grid-template-columns:1fr}.st{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.st{grid-template-columns:1fr}.st div{padding-bottom:20px}}
-/* 2. två stora kort */
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,1.6vw,26px);max-width:1680px;margin:0 auto}
+.hb{display:flex;gap:12px;flex-wrap:wrap;margin-top:clamp(22px,2.4vw,34px)}
+/* bild */
+.ph{position:relative;overflow:hidden;background:#3a4650;display:block}
+.ph>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+a.ph:hover>img{transform:scale(1.03)}
+.ph::after{content:"";position:absolute;inset:0;background:rgba(15,20,25,.22);pointer-events:none}
+.tx{position:absolute;z-index:1;color:#fff}
+.tx p{font-size:clamp(16px,1.25vw,21px);line-height:1.45;font-weight:500;margin-top:clamp(12px,1.2vw,20px);max-width:32ch}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(26px,3vw,48px)}
+.h2,.hd h2{font-size:clamp(32px,3vw,52px)}
+/* hero C */
+.hero{position:relative;min-height:min(90svh,880px);display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;background:#2b3a44}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:rgba(15,20,25,.4)}
+.hero .in{position:relative;z-index:1;padding-block:clamp(80px,10vw,140px)}
+.hero h1{font-size:clamp(54px,9vw,156px);line-height:.92;letter-spacing:-.035em}
+.hero h1 em{font-style:italic;font-weight:300;display:block}
+.hero p{font-size:clamp(17px,1.4vw,22px);font-weight:500;margin:22px auto 0;max-width:40ch}
+.hero .hb{justify-content:center}
+/* bildkort A */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,1.6vw,26px)}
 .pair .ph{aspect-ratio:16/10}
-.pair .tx{left:clamp(24px,6%,52px);right:24px;top:47%}
+.pair .tx{left:clamp(24px,6%,52px);right:24px;top:45%}
 .pair h3{font-size:clamp(38px,3.6vw,60px)}
 .pair .btn{margin-top:clamp(18px,2vw,26px)}
 @media(max-width:820px){.pair{grid-template-columns:1fr}.pair .ph{aspect-ratio:4/5}.pair .tx{top:auto;bottom:28px}}
-/* 3. mosaik */
-.mos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:clamp(300px,25vw,470px) clamp(360px,29vw,540px);gap:clamp(14px,1.6vw,26px);max-width:1680px;margin:0 auto}
+/* text B */
+.quote{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(28px,5vw,96px);align-items:center;padding-block:clamp(64px,8vw,128px)}
+.quote .ph{aspect-ratio:1;border-radius:50%;max-width:440px}
+.quote .ph::after{display:none}
+.quote blockquote{margin:0;font-size:clamp(30px,3.4vw,58px);line-height:1.12;font-weight:300;letter-spacing:-.02em}
+.quote blockquote strong{font-weight:700}
+.quote cite{display:block;font-style:normal;font-weight:600;margin-top:24px;color:var(--mut)}
+@media(max-width:760px){.quote{grid-template-columns:1fr}.quote .ph{width:150px}}
+/* bildkort D */
+.alt{display:grid;gap:clamp(48px,6vw,104px)}
+.alt>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,96px);align-items:center}
+.alt>div:nth-child(2) .ph{order:2}
+.alt .ph{aspect-ratio:5/4}
+.alt .ph::after{display:none}
+.alt p{color:var(--mut);margin-top:18px;max-width:44ch;font-size:clamp(17px,1.25vw,20px)}
+@media(max-width:820px){.alt>div{grid-template-columns:1fr}.alt>div:nth-child(2) .ph{order:0}}
+/* bildkort C */
+.mos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:clamp(300px,25vw,470px) clamp(360px,29vw,540px);gap:clamp(14px,1.6vw,26px)}
 .mos .ph:first-child{grid-row:span 2}
 .mos .ph:nth-child(2){grid-column:span 2}
 .mos .tx{left:clamp(24px,7%,50px);right:24px;top:clamp(24px,5%,48px)}
 .mos h3{font-size:clamp(34px,2.8vw,48px)}
 .mos .ph:first-child::after,.mos .ph:nth-child(2)::after{background:linear-gradient(to bottom,rgba(15,20,25,.42),rgba(15,20,25,.12) 55%)}
 @media(max-width:820px){.mos{grid-template-columns:1fr 1fr;grid-template-rows:auto}.mos .ph{min-height:260px}.mos .ph:first-child,.mos .ph:nth-child(2){grid-column:span 2;grid-row:auto;min-height:420px}}
-/* 4. märken */
-.brands h2{font-size:clamp(34px,3vw,52px);margin-bottom:clamp(28px,3.4vw,56px)}
-.row{margin-right:calc(var(--g)*-1);padding-right:var(--g);display:flex;gap:clamp(12px,1.2vw,20px);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:none}
+/* scrollrader */
+.row{display:flex;gap:clamp(12px,1.2vw,20px);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:none;margin-right:calc(var(--g)*-1);padding-right:var(--g)}
 .row::-webkit-scrollbar{display:none}
-.brand{flex:0 0 clamp(240px,23.5vw,465px);aspect-ratio:465/558;border-radius:clamp(16px,1.4vw,24px);scroll-snap-align:start}
-.brand::after{background:rgba(15,20,25,.42)}
-.brand .tx{inset:0;display:flex;align-items:center;justify-content:center}
-.brand .tx img{width:66%;max-height:22%;object-fit:contain;filter:brightness(0) invert(1)}
-/* rubrikrad */
-.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(28px,3.4vw,56px)}
-.hd h2,.h2{font-size:clamp(34px,3vw,52px)}
-.hd p{color:var(--mut);max-width:46ch}
-.lead{font-size:clamp(18px,1.4vw,22px);line-height:1.5;color:var(--mut);max-width:44ch;margin-top:18px}
-.btn.k{background:var(--ink);color:#fff;border-radius:999px}
-.btn.k:hover{background:#2b3a44}
-.btn.ol{background:transparent;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--ink)}
-.btn.ol:hover{background:#eef1f2}
-/* coacher */
 .coach{flex:0 0 clamp(220px,19vw,340px);aspect-ratio:3/4;border-radius:clamp(16px,1.4vw,24px);scroll-snap-align:start}
 .coach::after{background:linear-gradient(to top,rgba(15,20,25,.6),rgba(15,20,25,.08) 50%)}
 .coach .tx{left:22px;right:22px;bottom:20px}
 .coach h3{font-size:clamp(22px,1.6vw,28px);font-weight:700}
 .coach .tx p{font-size:15px;margin-top:4px}
-/* grupper */
-.box{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,28px);border-top:1.5px solid var(--ink);padding-top:22px}
-.box div{border:1px solid var(--line);padding:clamp(22px,2vw,32px);display:flex;flex-direction:column;gap:10px;min-height:190px}
-.box b{font-size:clamp(34px,3vw,52px);font-weight:800;line-height:1}
-.box span{color:var(--mut)}
-.erb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,28px);margin-top:clamp(28px,3vw,44px)}
-.erb div{border-top:1px solid var(--line);padding-top:16px}
-.erb h3{font-size:19px;font-weight:700;margin-bottom:6px}
-.erb p{color:var(--mut);font-size:16px}
-.fine{color:var(--mut);font-size:15px;margin-top:24px}
-@media(max-width:900px){.box,.erb{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.erb{grid-template-columns:1fr}.box div{min-height:0;padding:18px}.box b{font-size:30px}}
-/* faq */
-.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(32px,5vw,96px)}
-.faq .list{border-top:1.5px solid var(--ink)}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-weight:600;font-size:clamp(17px,1.25vw,20px)}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-size:26px;line-height:1;font-weight:400;transition:transform .2s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{color:var(--mut);padding:0 0 22px;max-width:62ch}
-@media(max-width:900px){.faq{grid-template-columns:1fr}}
+.brand{flex:0 0 clamp(240px,23.5vw,465px);aspect-ratio:465/558;border-radius:clamp(16px,1.4vw,24px);scroll-snap-align:start}
+.brand::after{background:rgba(15,20,25,.42)}
+.brand .tx{inset:0;display:flex;align-items:center;justify-content:center}
+.brand .tx img{width:66%;max-height:22%;object-fit:contain;filter:brightness(0) invert(1)}
+.arrows{display:flex;gap:8px}
+.arrows button{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--ink);background:#fff;color:var(--ink);font-size:20px;cursor:pointer;transition:background .2s}
+.arrows button:hover{background:var(--fog)}
+/* uppmaning A */
+.cta{position:relative;min-height:clamp(420px,38vw,600px);display:grid;align-items:center;color:#fff;overflow:hidden;background:#2b3a44;margin-top:clamp(40px,5vw,72px)}
+.cta>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cta::after{content:"";position:absolute;inset:0;background:rgba(15,20,25,.45)}
+.cta .in{position:relative;z-index:1;width:100%}
+.cta h2{font-size:clamp(40px,4.8vw,84px);letter-spacing:-.03em;max-width:14ch}
 /* hitta hit */
 .hit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,3vw,48px)}
+.hd p{color:var(--mut);max-width:46ch}
 .info{border-top:1.5px solid var(--ink)}
 .info div{padding:18px 0;border-bottom:1px solid var(--line)}
 .info h3{font-size:15px;font-weight:700;color:var(--mut);margin-bottom:4px}
 .info p{font-size:clamp(17px,1.25vw,20px);font-weight:500}
 .map{min-height:460px;border:0;width:100%;height:100%;filter:grayscale(.15)}
 @media(max-width:900px){.hit{grid-template-columns:1fr}.map{height:380px;min-height:0}}
-footer{border-top:1px solid var(--line);margin-top:clamp(40px,5vw,72px);padding-block:28px;color:var(--mut);font-size:15px}
+footer{border-top:1px solid var(--line);padding-block:28px;color:var(--mut);font-size:15px}
 footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
 <header class="nav"><div class="in">
   <a href="#" aria-label="Åre Sportshop"><img src="img/logo-svart.png" alt="Åre Sportshop" width="68" height="34"></a>
-  <ul><li><a href="#hyr">Hyr</a></li><li><a href="#coacher">Skidcoach</a></li><li><a href="#bootfitting">Bootfitting</a></li><li><a href="#marken">Märken</a></li><li><a href="#fragor">Frågor</a></li><li><a href="#hitta">Hitta hit</a></li></ul>
+  <ul><li><a href="#hyr">Hyr</a></li><li><a href="#bootfitting">Bootfitting</a></li><li><a href="#academy">Skidcoach</a></li><li><a href="#coacher">Coacher</a></li><li><a href="#marken">Märken</a></li><li><a href="#hitta">Hitta hit</a></li></ul>
   <a class="btn d" href="#hitta">Boka hyra</a>
 </div></header>
 
 <main>
 <section class="hero">
-  <div class="slides" aria-hidden="true">
-    <img src="img/carving-1600.webp" alt="" fetchpriority="high">
-    <img src="img/coach-1600.webp" alt="" loading="lazy">
-    <img src="img/fjall-1600.webp" alt="" loading="lazy">
-    <img src="img/lift-1600.webp" alt="" loading="lazy">
-  </div>
-  <div class="in hx">
-    <span class="open">Öppet idag 10–16</span>
-    <h1>Byggd för fjällets <em>bästa dagar</em></h1>
-    <p>Uthyrning, bootfitting och skidcoacher i Undersåker, mitt i Åredalen.</p>
+  <img src="img/fjall-1600.webp" srcset="img/fjall-800.webp 800w, img/fjall-1600.webp 1440w" sizes="100vw" alt="Fjälltoppar ovanför molnen i Åredalen" fetchpriority="high">
+  <div class="in">
+    <h1>Närmare <em>fjället</em></h1>
+    <p>Uthyrning, bootfitting och skidcoacher i Undersåker. Öppet varje dag 10–16.</p>
     <div class="hb"><a class="btn" href="#hyr">Boka hyra</a><a class="btn o" href="#hitta">Hitta hit</a></div>
   </div>
-  <nav class="in hl" aria-label="Snabbval">
-    <a href="#hyr"><span>Hyr utrustning</span><i>→</i></a>
-    <a href="#coacher"><span>Anlita skidcoach</span><i>→</i></a>
-    <a href="#bootfitting"><span>Bootfitting</span><i>→</i></a>
-  </nav>
 </section>
 
-<section class="sec in intro">
-  <p class="stmt">Skidverkstad, uthyrning och skidskola under samma tak. Sedan 2004 i den gamla bensinmacken längs E14.</p>
-  <div class="facts">
-    <div><b>2004</b><span>Startade i ett gammalt snickeri i dalen</span></div>
-    <div><b>20</b><span>Coacher i Åre Ski Academy</span></div>
-    <div><b>10–16</b><span>Öppet varje dag, hela säsongen</span></div>
+<section class="sec in" id="hyr"><div class="pair">
+  <a class="ph" href="#hitta"><img src="img/lift-800.webp" alt="Lift i Åre en klar vinterdag"><div class="tx"><h3>Uthyrning</h3><p>Skidor, snowboard och tur för en dag eller hela säsongen.</p><span class="btn sq">Boka hyra</span></div></a>
+  <a class="ph" href="#academy"><img src="img/coach-800.webp" alt="Skidcoach som carvar i pisten"><div class="tx"><h3>Anlita skidcoach</h3><p>Halv- eller heldag med Åre Ski Academy. Från 3 000 kr.</p><span class="btn sq">Boka coach</span></div></a>
+</div></section>
+
+<section class="in quote">
+  <div class="ph"><img src="img/coach/daniel.webp" alt="Daniel, Åre Ski Academy" loading="lazy"></div>
+  <div>
+    <blockquote>”Målet har alltid varit detsamma: <strong>att varje kund får en perfekt skiddag.</strong>”</blockquote>
+    <cite>Daniel, Åre Ski Academy</cite>
   </div>
 </section>
 
-<section class="in" id="hyr"><div class="pair">
-  <a class="ph" href="#hitta"><img src="img/lift-800.webp" alt="Lift i Åre en klar vinterdag"><div class="tx"><h3>Uthyrning</h3><p>Skidor, snowboard och tur för en dag eller hela säsongen.</p><span class="btn">Boka hyra</span></div></a>
-  <a class="ph" href="#coacher"><img src="img/coach-800.webp" alt="Skidcoach som carvar i pisten"><div class="tx"><h3>Anlita skidcoach</h3><p>Halv- eller heldag med Åre Ski Academy. Från 3 000 kr.</p><span class="btn">Boka coach</span></div></a>
+<section class="sec in"><div class="alt">
+  <div id="bootfitting"><div class="ph"><img src="img/boot2-800.webp" alt="Bootfitting i verkstaden" loading="lazy"></div><div><h2 class="h2">Bootfitting</h2><p>Vi analyserar foten, väljer pjäxa efter den och anpassar tills det sitter. Formgjutna sulor, slipning och formsprutad innersko. Även pjäxor som är köpta någon annanstans.</p><div class="hb"><a class="btn k" href="#hitta">Boka tid</a></div></div></div>
+  <div id="academy"><div class="ph"><img src="img/sofia-800.webp" alt="Skidcoach Sofia" loading="lazy"></div><div><h2 class="h2">Åre Ski Academy</h2><p>Coachen möter er vid stugan, hotellet eller i backen och lägger upp dagen efter er nivå: pist, offpist, topptur eller längd. Halvdag från 3 000 kr, heldag från 5 000 kr.</p><div class="hb"><a class="btn k" href="#hitta">Boka coach</a></div></div></div>
 </div></section>
 
-<section class="band" id="bootfitting"><div class="in">
-  <div class="bt">
-    <h2>Pjäxor som sitter från första svängen</h2>
-    <div><p>Vi analyserar foten, väljer pjäxa efter den och anpassar tills det sitter. Även pjäxor som är köpta någon annanstans.</p>
-    <div class="hb"><a class="btn k" href="#hitta">Boka bootfitting</a><a class="btn ol" href="#fragor">Vanliga frågor</a></div></div>
-  </div>
-  <div class="st">
-    <div><h3>Fotanalys</h3><p>Fotvalv, fotbredd och rörlighet kartläggs efter ett samtal om er åkning.</p></div>
-    <div><h3>Pjäxposition</h3><p>Grundpositionen som ger kontroll och kraftöverföring.</p></div>
-    <div><h3>Rätt modell</h3><p>Vald efter fotprofil och mål, oavsett märke eller flex.</p></div>
-    <div><h3>Formgjutna sulor</h3><p>Foten placeras neutralt så att ni står stabilt.</p></div>
-    <div><h3>Slipning och lästning</h3><p>Skal, läst, flex och tåbox justeras tills det sitter.</p></div>
-    <div><h3>Formsprutad innersko</h3><p>PU-skum sprutas in medan ni har pjäxan på er.</p></div>
-  </div>
-</div></section>
-
-<section class="sec in" id="upptack"><div class="mos">
+<section class="sec in"><div class="mos">
   <a class="ph" href="#marken"><img src="img/skidor-800.webp" alt="Skidor i butiken"><div class="tx"><h3>Butiken</h3><p>Skidor, pjäxor och kläder för fjället.</p></div></a>
   <a class="ph" href="#hitta"><img src="img/grupp-800.webp" alt="Grupp på fjället"><div class="tx"><h3>Modern skidteknik</h3><p>Tre steg i januari och februari 2027.</p></div></a>
   <a class="ph" href="#hyr"><img src="img/topptur-800.webp" alt="Topptur uppför fjället"><div class="tx"><h3>Topptur</h3></div></a>
   <a class="ph" href="#hyr"><img src="img/tur-800.webp" alt="Längdåkning"><div class="tx"><h3>Längd</h3></div></a>
 </div></section>
 
-<section class="sec in" id="grupper">
-  <div class="hd"><h2>Grupper och erbjudanden</h2><p>Fler än 10 personer räknas som grupp. Skicka bokningen minst fem dagar före ankomst.</p></div>
-  <div class="box">
-    <div><b>10 %</b><span>Fler än 10 personer</span></div>
-    <div><b>15 %</b><span>Fler än 20 personer</span></div>
-    <div><b>15 % + 2</b><span>Fler än 40 personer, två fria utrustningspaket</span></div>
-    <div><b>15 % + 4</b><span>Fler än 80 personer, fyra fria utrustningspaket</span></div>
-  </div>
-  <div class="erb">
-    <div><h3>Partnerboenden</h3><p>10 % för gäster på bland annat Ski Hotell, Hosgården och Sundmans Fjällgård.</p></div>
-    <div><h3>Volvokortet</h3><p>10 % vecka 7–14, 15 % övriga veckor.</p></div>
-    <div><h3>Studenter</h3><p>15 % för högskolestudenter som checkar in.</p></div>
-    <div><h3>Årebussen</h3><p>10 % för resenärer med Årebussen.</p></div>
-  </div>
-  <p class="fine">Erbjudandena gäller hyra, inte köp, och går inte att kombinera.</p>
-</section>
-
 <section class="sec in" id="coacher">
-  <div class="hd"><h2>Våra coacher</h2><p>Skidlärare, skidåkare och tekniker. Coachen möter er vid stugan, hotellet eller i backen.</p></div>
+  <div class="hd"><h2>Våra coacher</h2><div class="arrows"><button type="button" data-r="coachrow" data-d="-1" aria-label="Föregående">←</button><button type="button" data-r="coachrow" data-d="1" aria-label="Nästa">→</button></div></div>
   <div class="row" id="coachrow"></div>
 </section>
 
-<section class="sec in" id="fragor"><div class="faq">
-  <h2 class="h2">Vanliga frågor</h2>
-  <div class="list">
-    <details><summary>Var hämtar vi utrustningen?</summary><p>I butiken på Fjällfararvägen 10 i Undersåker eller på servicestationen på Hotel Fjällgården, direkt vid backen.</p></details>
-    <details><summary>Kan vi byta pjäxa under veckan?</summary><p>Ja. Sitter pjäxan inte rätt byter ni.</p></details>
-    <details><summary>Ingår hjälm?</summary><p>För 0–17 år i alpin- och snowboardpaketen. Vuxna kan hyra hjälm separat.</p></details>
-    <details><summary>Vad ingår om vi hyr länge?</summary><p>Hyr ni längre än fyra dagar ingår extra slipning, vallning eller byte av skida.</p></details>
-    <details><summary>Kostar det att ändra utrustning?</summary><p>70 kr i administrationsavgift samt eventuell prisskillnad.</p></details>
-    <details><summary>Kan ni anpassa pjäxor vi köpt någon annanstans?</summary><p>Ja, priset beror på hur stort ingreppet är.</p></details>
-    <details><summary>Var möter skidcoachen oss?</summary><p>Vid stugan, hotellet eller i backen.</p></details>
-  </div>
-</div></section>
-
-<section class="sec in brands" id="marken">
-  <h2>Märken i butiken</h2>
+<section class="sec in" id="marken">
+  <h2 class="h2" style="margin-bottom:clamp(26px,3vw,48px)">Märken i butiken</h2>
   <div class="row" id="brands"></div>
 </section>
 
-<section class="sec in" id="hitta">
+<section class="cta"><img src="img/topptur-1600.webp" alt="" loading="lazy">
+  <div class="in"><h2>Boka utrustningen innan ni kommer</h2><div class="hb"><a class="btn" href="#hitta">Boka hyra</a><a class="btn o" href="tel:+4664730500">Ring 0647-305 00</a></div></div>
+</section>
+
+<section class="sec in" id="hitta" style="padding-top:clamp(64px,8vw,120px)">
   <div class="hd"><h2>Hitta hit</h2><p>I den gamla bensinmacken i Undersåker, längs E14 mellan Åre och Järpen.</p></div>
   <div class="hit">
     <div class="info">
@@ -279,8 +196,9 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 {
 const C=[['daniel','Daniel','Grundare, Åre Ski Academy'],['kristopher','Kristopher','Utbildar skidlärare'],['sofia','Sofia','Skidcoach'],['johanna','Johanna','Skidcoach'],['julia','Julia','Skidcoach'],['lykke','Lykke','Skidcoach'],['robban','Robban','Skidcoach'],['katarina','Katarina','Skidcoach'],['tova','Tova','Skidcoach'],['rakel','Rakel','Skidcoach'],['dennis','Dennis','Skidcoach']];
 document.getElementById('coachrow').innerHTML=C.map(([f,n,r])=>`<div class="ph coach"><img src="img/coach/${f}.webp" alt="${n}" loading="lazy"><div class="tx"><h3>${n}</h3><p>${r}</p></div></div>`).join('');
-const B=[['atomic','extrem-800'],['salomon','pjaxor-800'],['fischer','tur-800'],['dalbello','boot1-1600'],['blizzard','extrem-800'],['k2','carving-1600'],['extrem','fjall-800']];
+const B=[['atomic','extrem-800'],['salomon','pjaxor-800'],['fischer','tur-800'],['dalbello','boot1-1600'],['blizzard','fjall-800'],['k2','carving-1600'],['extrem','lift-800']];
 document.getElementById('brands').innerHTML=B.map(([l,i])=>`<div class="ph brand"><img src="img/${i}.webp" alt="" loading="lazy"><div class="tx"><img src="img/logos/${l}.png" alt="${l[0].toUpperCase()+l.slice(1)}"></div></div>`).join('');
+document.querySelectorAll('.arrows button').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.r);const c=r.firstElementChild;const w=c?c.getBoundingClientRect().width+16:300;r.scrollBy({left:w*Number(b.dataset.d),behavior:'smooth'})}));
 }
 </script>
 </body>
