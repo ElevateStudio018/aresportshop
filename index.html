@@ -45,7 +45,8 @@ a.ph:hover>img{transform:scale(1.03)}
 .h2,.hd h2{font-size:clamp(32px,3vw,52px)}
 /* hero C */
 .hero{position:relative;min-height:min(90svh,880px);display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;background:#2b3a44}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media(prefers-reduced-motion:reduce){.hero>video{display:none}.hero{background:#2b3a44 url(img/hero-video.webp) center/cover}}
 .hero::after{content:"";position:absolute;inset:0;background:rgba(15,20,25,.4)}
 .hero .in{position:relative;z-index:1;padding-block:clamp(80px,10vw,140px)}
 .hero h1{font-size:clamp(54px,9vw,156px);line-height:.92;letter-spacing:-.035em}
@@ -128,7 +129,10 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <main>
 <section class="hero">
-  <img src="img/fjall-1600.webp" srcset="img/fjall-800.webp 800w, img/fjall-1600.webp 1440w" sizes="100vw" alt="Fjälltoppar ovanför molnen i Åredalen" fetchpriority="high">
+  <video autoplay muted loop playsinline preload="auto" poster="img/hero-video.webp" aria-hidden="true">
+    <source src="video/hero-m.mp4" type="video/mp4" media="(max-width: 760px)">
+    <source src="video/hero.mp4" type="video/mp4">
+  </video>
   <div class="in">
     <h1>Närmare <em>fjället</em></h1>
     <p>Uthyrning, bootfitting och skidcoacher i Undersåker. Öppet varje dag 10–16.</p>
